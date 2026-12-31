@@ -6,6 +6,18 @@ A self-hosted personal blog template based on the design and features of Lorne's
 
 The interface is currently in Simplified Chinese.
 
+## Screenshots
+
+The following screenshots show the actual template interface rendered with sample posts, not the original blog's content.
+
+**Homepage**
+
+![Orbit Blog homepage with a featured post and article grid](docs/screenshots/home.jpg)
+
+| Article reader | Markdown editor with live preview |
+| --- | --- |
+| ![Article reading interface](docs/screenshots/article.jpg) | ![Markdown writing dashboard](docs/screenshots/editor.jpg) |
+
 ## Features
 
 - Markdown writing, live preview, automatic draft saving, image uploads, and image layout tools
