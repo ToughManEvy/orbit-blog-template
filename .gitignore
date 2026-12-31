@@ -1,0 +1,13 @@
+dist/
+node_modules/
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+cloudflare-*.sql
+*.sqlite*
+*.zip
+.migration-backup*/
+public/images/*
+.DS_Store

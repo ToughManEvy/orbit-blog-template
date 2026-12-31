@@ -1,0 +1,2 @@
+ADMIN_PASSWORD_HASH=generate-with-npm-run-hash-password
+JWT_SECRET=replace-with-at-least-32-random-characters

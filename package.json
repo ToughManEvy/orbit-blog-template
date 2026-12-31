@@ -1,0 +1,30 @@
+{
+  "name": "orbit-blog-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-frontend.js",
+    "check": "node --check worker/index.mjs && node --check script.js && node --check api.js && node --check scripts/build-frontend.js && node --check scripts/hash-worker-password.js && node --check scripts/backup-to-d1-sql.js && node --check scripts/smoke-worker.js",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "node scripts/preflight-deploy.js && npm run build && wrangler deploy",
+    "smoke": "node scripts/smoke-worker.js",
+    "hash-password": "node scripts/hash-worker-password.js",
+    "import:backup": "node scripts/backup-to-d1-sql.js",
+    "test": "node scripts/test-pinned-post.mjs",
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "test:ui": "npm run build && node scripts/test-analytics-ui.cjs && node scripts/test-image-layout.cjs"
+  },
+  "dependencies": {
+    "dompurify": "3.5.2",
+    "fflate": "^0.8.2",
+    "marked": "18.4.5"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "wrangler": "^4.33.1"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "MIT"
+}
